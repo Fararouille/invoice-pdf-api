@@ -31,7 +31,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run test suite
-        run: pytest
+        run: python -m pytest
 
   smoke:
     name: Live server smoke test
